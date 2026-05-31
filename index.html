@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>cs web</title>
+    <style>
+      body {
+        font-family: 'Courier New', monospace;
+        background: linear-gradient(white, lightgray);
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+      }
+      .logo {
+        background: black;
+        color: white;
+        border-radius: 12px;
+        margin: 20px;
+      }
+      .ham {
+        display: block;
+        cursor: pointer;
+      }
+      .navbar ul {
+        display: none;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        gap: 20px;
+        color: darkred;
+        cursor: pointer;
+      }
+      .ppmuncul {
+        display: block !important;
+      }
+      .wrapper {
+        display: grid;
+        grid-template-columns: 160px 1fr;
+      }
+      .sidebar {
+        background: linear-gradient(lightgray, gray);
+        border-radius: 12px;
+        min-height: 100vh;
+      }
+      .lg {
+        text-align: center;
+        margin: 20px;
+        border-radius: 12px;
+        background: black;
+        color: white;
+      }
+      .sidebar ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+        flex-direction: column;
+        margin-top: 40px;
+        gap: 20px;
+        list-style: none;
+        color: darkred;
+      }
+      .sidebar li {
+        background: darkred;
+        color: white;
+        border-radius: 12px;
+        width: 100px;
+        text-align: center;
+        transition: 0.3s;
+        cursor: pointer;
+      }
+      .sidebar li:hover {
+        transform: translateX(-10px);
+        transition: 0.3s;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .card {
+        color: darkred;
+      }
+      .card button {
+        background: darkred;
+        color: white;
+        border-radius: 12px;
+        border: none;
+        padding: 5px;
+        transition: 0.3s;
+        cursor: pointer;
+      }
+      .card button:hover {
+        transform: translateX(-10px);
+        transition: 0.3s;
+      }
+      .jjjj {
+        background: black;
+        color: white;
+      }
+      @media(min-width: 768px) {
+        .navbar ul {
+          list-style: none;
+          display: flex;
+          gap: 20px;
+        }
+        .ham {
+          display: none;
+        }
+        .wrapper {
+          grid-template-columns: 250px 1fr;
+        }
+      }
+   
+    </style>
+  </head>
+  <body id="oo">
+    <div class="navbar">
+      <div class="logo">TULWHITEHAT</div>
+      <div class="ham" id="gwpaham">=</div>
+      <ul id="ggbuddy">
+        <li>Pentest AI</li>
+        <li>Python best hackers</li>
+        <li>FATH AI</li>
+      </ul>
+    </div>
+    <div class="wrapper">
+      <div class="sidebar">
+        <div class="lg">TULZHUB</div>
+        <ul>
+          <li>CS Roadmap</li>
+          <li>Tul AI</li>
+          <li>Where to start</li>
+        </ul>
+      </div>
+      <div class="container">
+        <div class="card">
+          <h2>Welcome to TULZWEBSITE</h2>
+          <p>learn how the cyber world works here</p>
+          <button id="ooo">DARKMODE</button>
+        </div>
+      </div>
+    </div>
+    <script>
+      const bb = document.querySelector("#gwpaham");
+      const ll = document.querySelector("#ggbuddy");
+      const btn = document.querySelector("#ooo");
+      const qq = document.querySelector("#oo");
+
+      bb.addEventListener('click', function() {
+        ll.classList.toggle("ppmuncul");
+      })
+
+      btn.addEventListener('click', function() {
+        qq.classList.toggle("jjjj");
+      })
+    </script>
+  </body>
+</html>
